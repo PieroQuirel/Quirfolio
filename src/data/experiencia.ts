@@ -35,6 +35,8 @@ export const EXPERIENCIA: Experiencia[] = [
 		],
 		stack: ["Astro", "Next.js", "Laravel", "Tailwind", "Supabase"],
 		herramientas: ["Figma", "Gemini", "Claude Code", "Netlify", "Canva", "Adobe Premier"],
+		web: "https://cubexed.com/",
+		linkedin: "https://www.linkedin.com/company/cubexed/",
 		gracias:
 			"Muchisimas gracias a mi amada novia Bri por siempre creer en mi, TE AMO TANTO! (..◜ᴗ◝..) ♡",
 	},
